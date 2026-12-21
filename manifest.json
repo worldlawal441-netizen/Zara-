@@ -1,6 +1,6 @@
 {
-  "name": "The Architecture of Mastery",
-  "short_name": "Mastery",
+  "name": "zara",
+  "short_name": "zara",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
