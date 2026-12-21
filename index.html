@@ -827,9 +827,20 @@
       if (e.key === 'ArrowRight') goChapter(1);
     });
 
-    // Boot
+      // Boot
     applyPreferences();
     renderChapter();
   </script>
+
+<script>
+  document.head.insertAdjacentHTML('beforeend',
+    '<link rel="manifest" href="manifest.json">' +
+    '<link rel="apple-touch-icon" href="icon-app-192.png">' +
+    '<meta name="theme-color" content="#1f5c4a">');
+  document.querySelector('[aria-label="Font size"]').classList.replace('hidden', 'flex');
+  document.getElementById('bookTitleHeader').parentElement.classList.add('hidden', 'sm:block');
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
 </body>
 </html>
+  
