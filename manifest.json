@@ -2,5 +2,13 @@
   "name": "Zara",
   "short_name": "Zara",
   "start_url": "/",
-  "display": "standalone"
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/icon-app-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
+
